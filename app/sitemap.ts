@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/projets", priority: 0.9 },
     { path: "/tarifs", priority: 0.8 },
     { path: "/a-propos", priority: 0.7 },
+    { path: "/avis", priority: 0.6 },
     { path: "/contact", priority: 0.8 },
   ];
   return pages.map(({ path, priority }) => ({

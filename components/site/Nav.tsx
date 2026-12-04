@@ -14,6 +14,7 @@ export const pages = [
   { href: "/projets", label: "Projets" },
   { href: "/a-propos", label: "À propos" },
   { href: "/tarifs", label: "Tarifs" },
+  { href: "/avis", label: "Avis" },
 ];
 
 export default function Nav() {

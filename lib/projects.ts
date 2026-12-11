@@ -44,6 +44,30 @@ export const featured = {
 
 export const projects: Project[] = [
   {
+    slug: "ptcpadel",
+    name: "Padel Training Camp",
+    category: "Coaching sportif · Réservation",
+    place: "Etoy · Préverenges",
+    description: "Des sessions de padel de trois heures : agenda des dates, places restantes par terrain et réservation en ligne.",
+    url: "https://ptc-padel.vercel.app",
+  },
+  {
+    slug: "francesco",
+    name: "Francesco Besio",
+    category: "Photographe · Portfolio immersif",
+    place: "Suisse",
+    description: "Un portfolio en 3D : on avance dans la forêt pour choisir son univers, parmi cinq séries et plus de 200 images.",
+    url: "https://francis-tau.vercel.app",
+  },
+  {
+    slug: "xinta",
+    name: "Xinta",
+    category: "Conseil en gestion de projet",
+    place: "Suisse & Europe",
+    description: "Un site trilingue clair et posé pour un cabinet de conseil : publics, offres, méthode et prise de contact.",
+    url: "https://www.xinta.ch",
+  },
+  {
     slug: "jdlphotography",
     name: "JDL Photography",
     category: "Photographe sportif · Portfolio",

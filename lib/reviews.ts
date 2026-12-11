@@ -9,6 +9,8 @@ export type Review = {
   name: string;
   /* Activité ou entreprise, ex. « Restaurant du Tennis, Morges » */
   business?: string;
+  /* Lien vers son site, affiché sous le nom (optionnel) */
+  url?: string;
   /* Note de 1 à 5 */
   rating: number;
   text: string;
@@ -20,6 +22,7 @@ export const reviews: Review[] = [
   {
     name: "Capucine Caulliez",
     business: "Créatrice de contenu",
+    url: "https://capucine-caulliez-studio.vercel.app",
     rating: 5,
     text: "iTrame a créé mon site de A à Z, et le résultat est top. Design élégant, site fluide et fidèle à mon univers. Il était toujours disponible et réactif, même le week-end ! Je recommande les yeux fermés.",
     date: "Décembre 2026",

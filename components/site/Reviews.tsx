@@ -52,6 +52,18 @@ export default function Reviews({
                 <p className="mt-0.5 text-sm text-muted">
                   {[r.business, r.date].filter(Boolean).join(" · ")}
                 </p>
+                {r.url && (
+                  <a
+                    href={r.url}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={`Voir le site de ${r.name} (nouvel onglet)`}
+                    className="group mt-3 inline-flex items-center gap-1.5 text-sm underline decoration-paper/20 underline-offset-4 transition hover:decoration-rose"
+                  >
+                    {r.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+                    <span className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
+                  </a>
+                )}
               </footer>
             </Reveal>
           ))}

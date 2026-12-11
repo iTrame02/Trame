@@ -44,6 +44,14 @@ export const featured = {
 
 export const projects: Project[] = [
   {
+    slug: "jdlphotography",
+    name: "JDL Photography",
+    category: "Photographe sportif · Portfolio",
+    place: "Suisse",
+    description: "Un portfolio de photographe sportif : galerie 3D à faire tourner, dix catégories du football au mariage, et les services présentés clairement.",
+    url: "https://www.jdl-photography.ch",
+  },
+  {
     slug: "capucinecaulliez",
     name: "Capucine Caulliez Studio",
     category: "Photographe · Portfolio",

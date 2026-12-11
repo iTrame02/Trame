@@ -17,6 +17,13 @@ export type Review = {
 };
 
 export const reviews: Review[] = [
+  {
+    name: "Capucine Caulliez",
+    business: "Créatrice de contenu",
+    rating: 5,
+    text: "iTrame a créé mon site de A à Z, et le résultat est top. Design élégant, site fluide et fidèle à mon univers. Il était toujours disponible et réactif, même le week-end ! Je recommande les yeux fermés.",
+    date: "Décembre 2026",
+  },
   // {
   //   name: "Prénom Nom",
   //   business: "Activité, Ville",

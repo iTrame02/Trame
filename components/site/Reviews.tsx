@@ -44,7 +44,7 @@ export default function Reviews({
       {list.length > 0 ? (
         <ul className="mt-16 grid gap-px border border-line bg-line md:mt-24 md:grid-cols-2">
           {list.map((r, i) => (
-            <Reveal as="li" key={`${r.name}-${i}`} delay={(i % 2) * 0.08} className="flex flex-col bg-ink p-7 md:p-10">
+            <Reveal as="li" key={`${r.name}-${i}`} delay={(i % 2) * 0.08} className="flex flex-col bg-ink p-7 md:p-10 md:odd:last:col-span-2">
               <Stars rating={r.rating} />
               <blockquote className="mt-6 flex-1 text-lg leading-relaxed md:text-xl">« {r.text} »</blockquote>
               <footer className="mt-8 border-t border-line pt-5">

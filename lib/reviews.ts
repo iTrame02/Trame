@@ -20,6 +20,14 @@ export type Review = {
 
 export const reviews: Review[] = [
   {
+    name: "Ali Yilmaz",
+    business: "Restaurant du Tennis, Morges",
+    url: "https://www.restaurantdutennis.ch",
+    rating: 5,
+    text: "Une excellente expérience ! Un jeune professionnel talentueux, réactif et à l’écoute, qui a su créer notre site internet rapidement, avec un design moderne, soigné et parfaitement adapté à nos attentes. Le suivi après la mise en ligne est également irréprochable. Un travail de qualité, beaucoup de sérieux et de professionnalisme. Nous le recommandons vivement.",
+    date: "Décembre 2026",
+  },
+  {
     name: "Jimmy De Lorenzi",
     business: "Photographe indépendant",
     url: "https://www.jdl-photography.ch",

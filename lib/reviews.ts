@@ -20,6 +20,14 @@ export type Review = {
 
 export const reviews: Review[] = [
   {
+    name: "Jimmy De Lorenzi",
+    business: "Photographe indépendant",
+    url: "https://www.jdl-photography.ch",
+    rating: 5,
+    text: "Une belle collaboration avec des retour de qualité et toujours précis.",
+    date: "Décembre 2026",
+  },
+  {
     name: "Capucine Caulliez",
     business: "Créatrice de contenu",
     url: "https://capucine-caulliez-studio.vercel.app",
